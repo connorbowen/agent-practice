@@ -1,0 +1,46 @@
+{
+  "name": "mastra-agents-practice",
+  "version": "1.0.0",
+  "description": "A comprehensive project for practicing and learning Mastra agents",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "example:basic": "node examples/basic-agent/index.js",
+    "example:task": "node examples/task-agent/index.js",
+    "example:conversation": "node examples/conversation-agent/index.js",
+    "example:workflow": "node examples/workflow-agent/index.js",
+    "dev": "nodemon --watch examples --ext js --exec 'npm run example:basic'",
+    "setup": "npm install && mkdir -p examples exercises docs tests"
+  },
+  "keywords": [
+    "mastra",
+    "agents",
+    "ai",
+    "practice",
+    "learning",
+    "autonomous-systems"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@ai-sdk/openai": "^2.0.20",
+    "@mastra/core": "^0.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/mastra-agents-practice.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/mastra-agents-practice/issues"
+  },
+  "homepage": "https://github.com/yourusername/mastra-agents-practice#readme"
+}
